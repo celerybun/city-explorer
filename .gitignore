@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# R temporary files
+.Rhistory
+.RData
+
+# Temporary files
+*.tmp
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
