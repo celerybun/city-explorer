@@ -15,3 +15,15 @@ cities %>%
 # Rank cities by average daily travel cost
 cities %>%
   arrange(desc(average_daily_cost))
+
+  # Compare population across cities
+cities %>%
+  arrange(desc(population)) %>%
+  ggplot(aes(x = reorder(city, population), y = population)) +
+  geom_col() +
+  coord_flip() +
+  labs(
+    title = "Population by City",
+    x = "City",
+    y = "Population"
+  )
