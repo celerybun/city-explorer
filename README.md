@@ -13,7 +13,3 @@ A small project exploring cities in Japan.
 - Tokyo: Japan's capital
 - Kyoto: Known for its historic temples
 - Osaka: Known for its food culture
-
-## Data Notes
-
-Population figures are illustrative and used for Git practice.
