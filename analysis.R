@@ -1,0 +1,13 @@
+library(dplyr)
+library(ggplot2)
+
+cities <- read.csv("cities.csv")
+
+cities %>%
+  ggplot(aes(x = city, y = average_daily_cost)) +
+  geom_col() +
+  labs(
+    title = "Average Daily Travel Cost",
+    x = "City",
+    y = "Cost (JPY)"
+  )
