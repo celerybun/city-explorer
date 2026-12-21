@@ -11,3 +11,7 @@ cities %>%
     x = "City",
     y = "Cost (JPY)"
   )
+
+# Rank cities by average daily travel cost
+cities %>%
+  arrange(desc(average_daily_cost))
