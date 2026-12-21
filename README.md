@@ -7,3 +7,9 @@ A small project exploring cities in Japan.
 - Compare cities
 - Explore tourism data
 - Visualise city characteristics
+
+## Featured Cities
+
+- Tokyo: Japan's capital
+- Kyoto: Known for its historic temples
+- Osaka: Known for its food culture
